@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+env/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# 资料/数据类文件（防御性：本仓库只收代码，绝不收录任何业务资料或个人信息）
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.docx
+*.xlsx
+*.xls
+*.zip
+*.rar
